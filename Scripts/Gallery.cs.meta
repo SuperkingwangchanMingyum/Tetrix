@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 97a6d241b78d24680b17837e15b91fee
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 159193
+  packageName: Classic Bricks Puzzle
+  packageVersion: 1.0
+  assetPath: Assets/Classic Bricks Puzzle/Scripts/Gallery.cs
+  uploadId: 347328

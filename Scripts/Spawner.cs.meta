@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 02655c0e795174b1f9fc0b5758c22f27
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 100
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 159193
+  packageName: Classic Bricks Puzzle
+  packageVersion: 1.0
+  assetPath: Assets/Classic Bricks Puzzle/Scripts/Spawner.cs
+  uploadId: 347328
